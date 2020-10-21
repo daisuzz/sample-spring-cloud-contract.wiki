@@ -1,0 +1,13 @@
+# Web pages about Spring Cloud Contract
+- https://spring.io/projects/spring-cloud-contract
+- https://docs.spring.io/spring-cloud-contract/docs/2.2.4.RELEASE/reference/html/
+- https://cloud-samples.spring.io/spring-cloud-contract-samples/workshops.html
+- https://www.baeldung.com/spring-cloud-contract
+- https://devlog.arksystems.co.jp/2017/07/19/3344/
+- https://qiita.com/rhirabay/items/df48737bbc0ad10d780d
+- https://xn--fhqq99a3lb.jp/198
+- https://www.b1a9idps.com/posts/spring-cloud-contract-1
+- https://www.infoq.com/jp/news/2017/05/spring-cloud-contract/
+- https://www.slideshare.net/OgawaTakeshi/spring-datarestandspringcloudcontract
+- https://blog.tagbangers.co.jp/2018/11/03/spring-cloud-contract-and-pact
+- https://www.slideshare.net/tkaburagi/microservices-delivery-with-concourse-and-spring-cloud-contract
